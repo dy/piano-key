@@ -11,7 +11,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/dfcreative/piano-keys"
+    "url": "https://github.com/dy/piano-key"
   },
   "keywords": [
     "piano",
@@ -22,9 +22,9 @@
   "author": "Deema Ywanov",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/dfcreative/piano-keys/issues"
+    "url": "https://github.com/dy/piano-key/issues"
   },
-  "homepage": "https://github.com/dfcreative/piano-keys",
+  "homepage": "https://github.com/dy/piano-key#readme",
   "dependencies": {
     "mumath": "^1.0.2"
   }
